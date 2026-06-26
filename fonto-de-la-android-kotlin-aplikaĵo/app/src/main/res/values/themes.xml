@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Temo.ĉefa" parent="Theme.Material3.DayNight.NoActionBar"/>
+
+</resources>
